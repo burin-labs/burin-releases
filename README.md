@@ -33,4 +33,4 @@ shasum -a 256 Burin.Code.dmg
 
 ## License
 
-The binaries are proprietary. Use of them is governed by [LICENSE](LICENSE).
+Burin Code is open source under the MIT License or the Apache License 2.0, at your option. See [LICENSE](LICENSE).
