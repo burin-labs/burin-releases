@@ -1,22 +1,21 @@
 # Burin Code releases
 
-Signed downloads for [Burin Code](https://burincode.com/). This repository holds release
-assets and nothing else: no source code, and no issue tracker.
+This repository is reserved for signed Burin Code downloads. **No release has been
+published yet**, so there is nothing to download here and `brew install burin`
+does not work. Source code and issues live in
+[burin-labs/burin](https://github.com/burin-labs/burin).
+
+Burin is a free, open-source hobby project. You bring your own model key.
 
 ## Install
 
-macOS, with Homebrew:
+Build it from source. The
+[Burin README](https://github.com/burin-labs/burin#install-from-source) has the steps
+for the terminal UI (macOS, Linux, Windows) and the macOS IDE.
 
-```sh
-brew tap burin-labs/burin
-brew install --cask burin-code   # the macOS app
-brew install burin               # the terminal UI
-```
+## What a release would contain
 
-Or download the assets for your platform from the
-[latest release](https://github.com/burin-labs/burin-releases/releases/latest).
-
-## What each release contains
+If a release is published, it carries:
 
 - `Burin.Code.dmg`: the macOS app, signed with a Developer ID and notarized by Apple.
 - `burin-<target>.tar.gz`: the terminal UI for macOS (Apple silicon and Intel) and
